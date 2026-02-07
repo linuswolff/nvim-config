@@ -1,0 +1,13 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# Machine-specific lock files
+lazy-lock.json
+lazyvim.json
+
